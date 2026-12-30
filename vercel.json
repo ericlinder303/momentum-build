@@ -35,6 +35,10 @@
       "destination": "/site/reel-the-deep-privacy.html"
     },
     {
+      "source": "/reel-the-deep/support",
+      "destination": "/site/reel-the-deep-support.html"
+    },
+    {
       "source": "/reel-the-deep/terms",
       "destination": "/site/reel-the-deep-terms.html"
     },
