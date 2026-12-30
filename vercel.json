@@ -1,8 +1,62 @@
 {
   "rewrites": [
     {
+      "source": "/terms",
+      "destination": "/app.html"
+    },
+    {
       "source": "/(.*)",
-      "destination": "/index.html"
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?gymspark\\.app"
+        }
+      ],
+      "destination": "/app.html"
+    },
+    {
+      "source": "/",
+      "destination": "/site/home.html"
+    },
+    {
+      "source": "/marketing-order-system",
+      "destination": "/site/marketing-order-system.html"
+    },
+    {
+      "source": "/gym-spark",
+      "destination": "/site/gym-spark.html"
+    },
+    {
+      "source": "/reel-the-deep",
+      "destination": "/site/reel-the-deep.html"
+    },
+    {
+      "source": "/reel-the-deep/privacy",
+      "destination": "/site/reel-the-deep-privacy.html"
+    },
+    {
+      "source": "/reel-the-deep/terms",
+      "destination": "/site/reel-the-deep-terms.html"
+    },
+    {
+      "source": "/drawing-book",
+      "destination": "/site/drawing-book.html"
+    },
+    {
+      "source": "/drawing-book/privacy",
+      "destination": "/site/drawing-book-privacy.html"
+    },
+    {
+      "source": "/drawing-book/terms",
+      "destination": "/site/drawing-book-terms.html"
+    },
+    {
+      "source": "/legal",
+      "destination": "/site/legal.html"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/app.html"
     }
   ],
   "headers": [
@@ -26,6 +80,19 @@
           "value": "strict-origin-when-cross-origin"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/about",
+      "missing": [
+        {
+          "type": "host",
+          "value": "(www\\.)?gymspark\\.app"
+        }
+      ],
+      "destination": "/#about",
+      "permanent": false
     }
   ]
 }
